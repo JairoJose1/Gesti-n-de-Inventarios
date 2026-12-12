@@ -1,0 +1,2817 @@
+{
+  "racks": [
+    {
+      "id": "P1-I1",
+      "p": 1,
+      "s": "I",
+      "e": "1",
+      "title": "Tuercas y pernos",
+      "refs": [
+        [
+          "img/1b.jpg"
+        ]
+      ],
+      "style": "bin",
+      "note": "El PDF no numera estos niveles. Las divisiones se estimaron visualmente.",
+      "levels": [],
+      "x": 0.185,
+      "z": 6.585284552845529,
+      "w": 0.805430894308943,
+      "d": 0.366,
+      "angle": 90,
+      "h": 1.91,
+      "bounds": {
+        "1": [
+          0.035,
+          0.188
+        ],
+        "2": [
+          0.188,
+          0.341
+        ],
+        "3": [
+          0.341,
+          0.494
+        ],
+        "4": [
+          0.494,
+          0.647
+        ],
+        "5": [
+          0.647,
+          0.8
+        ],
+        "6": [
+          0.8,
+          0.953
+        ],
+        "7": [
+          0.953,
+          1.106
+        ],
+        "8": [
+          1.106,
+          1.259
+        ],
+        "9": [
+          1.259,
+          1.412
+        ],
+        "10": [
+          1.412,
+          1.565
+        ],
+        "11": [
+          1.565,
+          1.718
+        ],
+        "12": [
+          1.718,
+          1.871
+        ]
+      }
+    },
+    {
+      "id": "P1-I2",
+      "p": 1,
+      "s": "I",
+      "e": "2",
+      "title": "Tuercas y fijaciones",
+      "refs": [
+        [
+          "img/2b.jpg",
+          "img/2c.jpg"
+        ]
+      ],
+      "style": "bin2",
+      "note": "El PDF no numera estos niveles. Las divisiones se estimaron visualmente.",
+      "levels": [],
+      "x": 0.185,
+      "z": 5.845081300813009,
+      "w": 0.6669756097560975,
+      "d": 0.366,
+      "angle": 90,
+      "h": 1.76,
+      "bounds": {
+        "1": [
+          0.035,
+          0.1883
+        ],
+        "2": [
+          0.1883,
+          0.3415
+        ],
+        "3": [
+          0.3415,
+          0.4948
+        ],
+        "4": [
+          0.4948,
+          0.6481
+        ],
+        "5": [
+          0.6481,
+          0.8014
+        ],
+        "6": [
+          0.8014,
+          0.9546
+        ],
+        "7": [
+          0.9546,
+          1.1079
+        ],
+        "8": [
+          1.1079,
+          1.2612
+        ],
+        "9": [
+          1.2612,
+          1.4145
+        ],
+        "10": [
+          1.4145,
+          1.5677
+        ],
+        "11": [
+          1.5677,
+          1.721
+        ]
+      }
+    },
+    {
+      "id": "P1-I3",
+      "p": 1,
+      "s": "I",
+      "e": "3",
+      "title": "Miniestante de «snakes»",
+      "refs": [
+        [
+          "img/3b.jpg"
+        ]
+      ],
+      "style": "wire",
+      "note": "El PDF no numera estos niveles. Las divisiones se estimaron visualmente.",
+      "levels": [],
+      "x": 0.185,
+      "z": 5.296585365853659,
+      "w": 0.42201626016260163,
+      "d": 0.366,
+      "angle": 90,
+      "h": 1.88,
+      "bounds": {
+        "1": [
+          0.035,
+          0.3962
+        ],
+        "2": [
+          0.3962,
+          0.7574
+        ],
+        "3": [
+          0.7574,
+          1.1186
+        ],
+        "4": [
+          1.1186,
+          1.4798
+        ],
+        "5": [
+          1.4798,
+          1.841
+        ]
+      }
+    },
+    {
+      "id": "P1-I4",
+      "p": 1,
+      "s": "I",
+      "e": "4",
+      "title": "Cables y mangueras",
+      "refs": [
+        [
+          "img/4b.jpg"
+        ],
+        [
+          "img/4c.jpg"
+        ],
+        [
+          "img/5b.jpg"
+        ],
+        [
+          "img/5c.jpg"
+        ],
+        [
+          "img/5c.jpg"
+        ]
+      ],
+      "style": "wire",
+      "note": "N3 sin determinar en el PDF. N1 y N0 comparten foto.",
+      "levels": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "x": 0.185,
+      "z": 4.551056910569106,
+      "w": 1.061040650406504,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "0": [
+          0.035,
+          0.3144
+        ],
+        "1": [
+          0.3144,
+          0.7511
+        ],
+        "2": [
+          0.7511,
+          1.1877
+        ],
+        "3": [
+          1.1877,
+          1.6244
+        ],
+        "4": [
+          1.6244,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P1-I5",
+      "p": 1,
+      "s": "I",
+      "e": "5",
+      "title": "Miniestante de accesorios",
+      "refs": [
+        [
+          "img/6b.jpg"
+        ],
+        [
+          "img/7b.jpg"
+        ],
+        [
+          "img/7c.jpg"
+        ],
+        [
+          "img/8b.jpg"
+        ]
+      ],
+      "style": "wood",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 0.185,
+      "z": 3.778902439024391,
+      "w": 0.4752682926829268,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.0,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5165
+        ],
+        "2": [
+          0.5165,
+          0.998
+        ],
+        "3": [
+          0.998,
+          1.4795
+        ],
+        "4": [
+          1.4795,
+          1.961
+        ]
+      }
+    },
+    {
+      "id": "P1-I6A",
+      "p": 1,
+      "s": "I",
+      "e": "6A",
+      "title": "Accesorios en cajas",
+      "refs": [
+        [
+          "img/8c.jpg"
+        ],
+        [
+          "img/9b.jpg"
+        ],
+        [
+          "img/9c.jpg"
+        ],
+        [
+          "img/10b.jpg"
+        ]
+      ],
+      "style": "box",
+      "note": "El PDF repite «estante 6». Las letras A y B distinguen dos series de fotos. La separación física está por confirmar.",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 0.185,
+      "z": 3.0173983739837404,
+      "w": 1.039739837398374,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P1-I6B",
+      "p": 1,
+      "s": "I",
+      "e": "6B",
+      "title": "Accesorios en cajas",
+      "refs": [
+        [
+          "img/10c.jpg"
+        ],
+        [
+          "img/11b.jpg"
+        ],
+        [
+          "img/11c.jpg"
+        ],
+        [
+          "img/12b.jpg"
+        ]
+      ],
+      "style": "box",
+      "note": "El PDF repite «estante 6». Las letras A y B distinguen dos series de fotos. La separación física está por confirmar.",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 0.185,
+      "z": 1.9736585365853663,
+      "w": 1.039739837398374,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P1-I7",
+      "p": 1,
+      "s": "I",
+      "e": "7",
+      "title": "Gabinete y accesorios de audio",
+      "refs": [
+        [
+          "img/12c.jpg"
+        ],
+        [
+          "img/13b.jpg"
+        ],
+        [
+          "img/13b.jpg"
+        ],
+        [
+          "img/13c.jpg"
+        ]
+      ],
+      "style": "cab",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 0.185,
+      "z": 0.94589430894309,
+      "w": 1.0077886178861788,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P1-D1",
+      "p": 1,
+      "s": "D",
+      "e": "1",
+      "title": "Focos LED y cables",
+      "refs": [
+        [
+          "img/14b.jpg"
+        ],
+        [
+          "img/14c.jpg"
+        ],
+        [
+          "img/15b.jpg"
+        ],
+        [
+          "img/15c.jpg"
+        ]
+      ],
+      "style": "led",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.325,
+      "z": 6.352,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P1-D2",
+      "p": 1,
+      "s": "D",
+      "e": "2",
+      "title": "Iluminación y accesorios",
+      "refs": [
+        [
+          "img/16b.jpg"
+        ],
+        [
+          "img/16c.jpg"
+        ],
+        [
+          "img/17b.jpg"
+        ],
+        [
+          "img/17c.jpg"
+        ]
+      ],
+      "style": "led",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.325,
+      "z": 5.216,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P1-D3",
+      "p": 1,
+      "s": "D",
+      "e": "3",
+      "title": "Accesorios en cajas",
+      "refs": [
+        [
+          "img/18b.jpg"
+        ],
+        [
+          "img/18c.jpg"
+        ],
+        [
+          "img/19b.jpg"
+        ],
+        [
+          "img/19c.jpg"
+        ]
+      ],
+      "style": "box",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.325,
+      "z": 4.08,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P1-D4",
+      "p": 1,
+      "s": "D",
+      "e": "4",
+      "title": "Cajas de iluminación",
+      "refs": [
+        [
+          "img/20b.jpg"
+        ],
+        [
+          "img/20c.jpg"
+        ],
+        [
+          "img/21b.jpg"
+        ],
+        [
+          "img/21c.jpg"
+        ]
+      ],
+      "style": "dark",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.325,
+      "z": 2.9439999999999995,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P1-D5",
+      "p": 1,
+      "s": "D",
+      "e": "5",
+      "title": "Accesorios y repuestos",
+      "refs": [
+        [
+          "img/22b.jpg"
+        ],
+        [
+          "img/22c.jpg"
+        ],
+        [
+          "img/23b.jpg"
+        ],
+        [
+          "img/23c.jpg"
+        ]
+      ],
+      "style": "dark",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.325,
+      "z": 1.8079999999999994,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-I1",
+      "p": 2,
+      "s": "I",
+      "e": "1",
+      "title": "Repuestos pequeños",
+      "refs": [
+        [
+          "img/24b.jpg"
+        ],
+        [
+          "img/24c.jpg"
+        ],
+        [
+          "img/25b.jpg"
+        ],
+        [
+          "img/25b.jpg"
+        ]
+      ],
+      "style": "small",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.695,
+      "z": 6.352,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-I2",
+      "p": 2,
+      "s": "I",
+      "e": "2",
+      "title": "Accesorios en blíster",
+      "refs": [
+        [
+          "img/25c.jpg"
+        ],
+        [
+          "img/26b.jpg"
+        ],
+        [
+          "img/26c.jpg",
+          "img/26d.jpg"
+        ],
+        [
+          "img/27b.jpg"
+        ]
+      ],
+      "style": "small",
+      "note": "N2 se muestra en dos partes en el documento.",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.695,
+      "z": 5.216,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-I3",
+      "p": 2,
+      "s": "I",
+      "e": "3",
+      "title": "Trabatuercas y accesorios",
+      "refs": [
+        [
+          "img/27c.jpg"
+        ],
+        [
+          "img/28b.jpg"
+        ],
+        [
+          "img/28c.jpg"
+        ],
+        [
+          "img/29b.jpg"
+        ]
+      ],
+      "style": "small",
+      "note": "N2 y N1 figuran vacíos en el PDF.",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.695,
+      "z": 4.08,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-I4",
+      "p": 2,
+      "s": "I",
+      "e": "4",
+      "title": "Cajas y accesorios",
+      "refs": [
+        [
+          "img/29c.jpg"
+        ],
+        [
+          "img/30b.jpg"
+        ],
+        [
+          "img/30c.jpg"
+        ],
+        [
+          "img/31b.jpg"
+        ]
+      ],
+      "style": "box",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.695,
+      "z": 2.9439999999999995,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-I5",
+      "p": 2,
+      "s": "I",
+      "e": "5",
+      "title": "Fundas para vehículos",
+      "refs": [
+        [
+          "img/31c.jpg"
+        ],
+        [
+          "img/32b.jpg"
+        ],
+        [
+          "img/32c.jpg"
+        ],
+        [
+          "img/33b.jpg"
+        ],
+        [
+          "img/33c.jpg",
+          "img/34b.jpg"
+        ]
+      ],
+      "style": "cover",
+      "note": "",
+      "levels": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 1.695,
+      "z": 1.8079999999999994,
+      "w": 1.132,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.4402
+        ],
+        "2": [
+          0.4402,
+          0.8454
+        ],
+        "3": [
+          0.8454,
+          1.2506
+        ],
+        "4": [
+          1.2506,
+          1.6558
+        ],
+        "5": [
+          1.6558,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-D1",
+      "p": 2,
+      "s": "D",
+      "e": "1",
+      "title": "Accesorios y cable de parlante",
+      "refs": [
+        [
+          "img/35b.jpg",
+          "img/35c.jpg"
+        ],
+        [
+          "img/36b.jpg"
+        ],
+        [
+          "img/36c.jpg"
+        ]
+      ],
+      "style": "small",
+      "note": "",
+      "levels": [
+        3,
+        2,
+        1
+      ],
+      "x": 2.855,
+      "z": 5.39625,
+      "w": 1.1835,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.7103
+        ],
+        "2": [
+          0.7103,
+          1.3857
+        ],
+        "3": [
+          1.3857,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-D2",
+      "p": 2,
+      "s": "D",
+      "e": "2",
+      "title": "Accesorios y conos portátiles",
+      "refs": [
+        [
+          "img/37b.jpg"
+        ],
+        [
+          "img/37c.jpg"
+        ],
+        [
+          "img/38b.jpg"
+        ],
+        [
+          "img/38c.jpg"
+        ]
+      ],
+      "style": "small",
+      "note": "",
+      "levels": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 2.855,
+      "z": 4.20875,
+      "w": 1.1835,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.5415
+        ],
+        "2": [
+          0.5415,
+          1.048
+        ],
+        "3": [
+          1.048,
+          1.5545
+        ],
+        "4": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-D3",
+      "p": 2,
+      "s": "D",
+      "e": "3",
+      "title": "Organizadores y bobinas",
+      "refs": [
+        [
+          "img/39b.jpg"
+        ],
+        [
+          "img/39b.jpg"
+        ],
+        [
+          "img/39c.jpg"
+        ],
+        [
+          "img/40b.jpg"
+        ],
+        [
+          "img/40c.jpg"
+        ],
+        [
+          "img/41b.jpg"
+        ],
+        [
+          "img/41c.jpg"
+        ]
+      ],
+      "style": "box",
+      "note": "",
+      "levels": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 2.855,
+      "z": 3.02125,
+      "w": 1.1835,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.3244
+        ],
+        "2": [
+          0.3244,
+          0.6139
+        ],
+        "3": [
+          0.6139,
+          0.9033
+        ],
+        "4": [
+          0.9033,
+          1.1927
+        ],
+        "5": [
+          1.1927,
+          1.4821
+        ],
+        "6": [
+          1.4821,
+          1.7716
+        ],
+        "7": [
+          1.7716,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P2-D4",
+      "p": 2,
+      "s": "D",
+      "e": "4",
+      "title": "Paquetes, rollos y bolsas",
+      "refs": [
+        [
+          "img/42b.jpg"
+        ],
+        [
+          "img/42b.jpg"
+        ],
+        [
+          "img/42c.jpg"
+        ],
+        [
+          "img/42c.jpg"
+        ],
+        [
+          "img/43b.jpg"
+        ],
+        [
+          "img/43c.jpg"
+        ]
+      ],
+      "style": "cover",
+      "note": "",
+      "levels": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 2.855,
+      "z": 1.8337500000000002,
+      "w": 1.1835,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.3727
+        ],
+        "2": [
+          0.3727,
+          0.7103
+        ],
+        "3": [
+          0.7103,
+          1.048
+        ],
+        "4": [
+          1.048,
+          1.3857
+        ],
+        "5": [
+          1.3857,
+          1.7233
+        ],
+        "6": [
+          1.7233,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-I1",
+      "p": 3,
+      "s": "I",
+      "e": "1",
+      "title": "Focos y cable automotriz",
+      "refs": [
+        [
+          "img/44b.jpg"
+        ],
+        [
+          "img/44b.jpg"
+        ],
+        [
+          "img/44c.jpg"
+        ],
+        [
+          "img/44c.jpg"
+        ],
+        [
+          "img/45b.jpg"
+        ],
+        [
+          "img/45b.jpg"
+        ],
+        [
+          "img/45c.jpg"
+        ],
+        [
+          "img/45c.jpg"
+        ],
+        [
+          "img/46b.jpg"
+        ]
+      ],
+      "style": "tray",
+      "note": "",
+      "levels": [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 3.225,
+      "z": 5.39625,
+      "w": 1.1835,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.2601
+        ],
+        "2": [
+          0.2601,
+          0.4852
+        ],
+        "3": [
+          0.4852,
+          0.7103
+        ],
+        "4": [
+          0.7103,
+          0.9354
+        ],
+        "5": [
+          0.9354,
+          1.1606
+        ],
+        "6": [
+          1.1606,
+          1.3857
+        ],
+        "7": [
+          1.3857,
+          1.6108
+        ],
+        "8": [
+          1.6108,
+          1.8359
+        ],
+        "9": [
+          1.8359,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-I2",
+      "p": 3,
+      "s": "I",
+      "e": "2",
+      "title": "Cajones de relés y accesorios",
+      "refs": [
+        [
+          "img/46c.jpg"
+        ],
+        [
+          "img/46c.jpg"
+        ],
+        [
+          "img/47b.jpg"
+        ],
+        [
+          "img/47b.jpg"
+        ],
+        [
+          "img/47c.jpg"
+        ],
+        [
+          "img/47c.jpg"
+        ],
+        [
+          "img/48b.jpg",
+          "img/48c.jpg"
+        ],
+        [
+          "img/48b.jpg",
+          "img/48c.jpg"
+        ]
+      ],
+      "style": "drawer",
+      "note": "N2 y N1 aparecen tapados en el registro.",
+      "levels": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 3.225,
+      "z": 4.20875,
+      "w": 1.1835,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.2883
+        ],
+        "2": [
+          0.2883,
+          0.5415
+        ],
+        "3": [
+          0.5415,
+          0.7948
+        ],
+        "4": [
+          0.7948,
+          1.048
+        ],
+        "5": [
+          1.048,
+          1.3013
+        ],
+        "6": [
+          1.3013,
+          1.5545
+        ],
+        "7": [
+          1.5545,
+          1.8077
+        ],
+        "8": [
+          1.8077,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-I3",
+      "p": 3,
+      "s": "I",
+      "e": "3",
+      "title": "Accesorios eléctricos",
+      "refs": [
+        [
+          "img/49b.jpg"
+        ],
+        [
+          "img/49b.jpg"
+        ],
+        [
+          "img/49c.jpg"
+        ],
+        [
+          "img/50b.jpg"
+        ],
+        [
+          "img/50c.jpg"
+        ],
+        [
+          "img/51b.jpg"
+        ]
+      ],
+      "style": "dark",
+      "note": "N1 figura obstruido en el registro.",
+      "levels": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 3.225,
+      "z": 3.02125,
+      "w": 1.1835,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.3727
+        ],
+        "2": [
+          0.3727,
+          0.7103
+        ],
+        "3": [
+          0.7103,
+          1.048
+        ],
+        "4": [
+          1.048,
+          1.3857
+        ],
+        "5": [
+          1.3857,
+          1.7233
+        ],
+        "6": [
+          1.7233,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-I4",
+      "p": 3,
+      "s": "I",
+      "e": "4",
+      "title": "Cajas y accesorios",
+      "refs": [
+        [
+          "img/52b.jpg"
+        ],
+        [
+          "img/52b.jpg"
+        ],
+        [
+          "img/52c.jpg"
+        ],
+        [
+          "img/53b.jpg"
+        ],
+        [
+          "img/53c.jpg"
+        ],
+        [
+          "img/53c.jpg"
+        ],
+        [
+          "img/53c.jpg"
+        ]
+      ],
+      "style": "box",
+      "note": "",
+      "levels": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 3.225,
+      "z": 1.8337500000000002,
+      "w": 1.1835,
+      "d": 0.366,
+      "angle": 90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.3244
+        ],
+        "2": [
+          0.3244,
+          0.6139
+        ],
+        "3": [
+          0.6139,
+          0.9033
+        ],
+        "4": [
+          0.9033,
+          1.1927
+        ],
+        "5": [
+          1.1927,
+          1.4821
+        ],
+        "6": [
+          1.4821,
+          1.7716
+        ],
+        "7": [
+          1.7716,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-D1",
+      "p": 3,
+      "s": "D",
+      "e": "1",
+      "title": "Alarmas",
+      "refs": [
+        [
+          "img/54b.jpg"
+        ],
+        [
+          "img/54b.jpg"
+        ],
+        [
+          "img/54c.jpg"
+        ],
+        [
+          "img/55b.jpg"
+        ],
+        [
+          "img/55b.jpg"
+        ]
+      ],
+      "style": "alarm",
+      "note": "",
+      "levels": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 4.365,
+      "z": 5.882230215827338,
+      "w": 1.0715395683453235,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.4402
+        ],
+        "2": [
+          0.4402,
+          0.8454
+        ],
+        "3": [
+          0.8454,
+          1.2506
+        ],
+        "4": [
+          1.2506,
+          1.6558
+        ],
+        "5": [
+          1.6558,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-D2",
+      "p": 3,
+      "s": "D",
+      "e": "2",
+      "title": "Cláxones y sirenas",
+      "refs": [
+        [
+          "img/55c.jpg"
+        ],
+        [
+          "img/55c.jpg"
+        ],
+        [
+          "img/56b.jpg",
+          "img/56c.jpg"
+        ],
+        [
+          "img/57b.jpg"
+        ],
+        [
+          "img/57c.jpg"
+        ],
+        [
+          "img/58b.jpg"
+        ]
+      ],
+      "style": "alarm",
+      "note": "",
+      "levels": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 4.365,
+      "z": 4.806690647482014,
+      "w": 1.0715395683453235,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.3727
+        ],
+        "2": [
+          0.3727,
+          0.7103
+        ],
+        "3": [
+          0.7103,
+          1.048
+        ],
+        "4": [
+          1.048,
+          1.3857
+        ],
+        "5": [
+          1.3857,
+          1.7233
+        ],
+        "6": [
+          1.7233,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-D3",
+      "p": 3,
+      "s": "D",
+      "e": "3",
+      "title": "Ceras, aerosoles y líquidos",
+      "refs": [
+        [
+          "img/58c.jpg"
+        ],
+        [
+          "img/58c.jpg"
+        ],
+        [
+          "img/59b.jpg"
+        ],
+        [
+          "img/59c.jpg",
+          "img/60b.jpg"
+        ],
+        [
+          "img/60c.jpg",
+          "img/61b.jpg"
+        ],
+        [
+          "img/61c.jpg",
+          "img/62b.jpg"
+        ]
+      ],
+      "style": "can",
+      "note": "",
+      "levels": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 4.365,
+      "z": 3.7311510791366906,
+      "w": 1.0715395683453235,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          0.3727
+        ],
+        "2": [
+          0.3727,
+          0.7103
+        ],
+        "3": [
+          0.7103,
+          1.048
+        ],
+        "4": [
+          1.048,
+          1.3857
+        ],
+        "5": [
+          1.3857,
+          1.7233
+        ],
+        "6": [
+          1.7233,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-D4",
+      "p": 3,
+      "s": "D",
+      "e": "4",
+      "title": "Cintas, emblemas y protectores",
+      "refs": [
+        [
+          "img/62c.jpg"
+        ],
+        [
+          "img/62c.jpg"
+        ],
+        [
+          "img/63b.jpg"
+        ],
+        [
+          "img/63b.jpg"
+        ],
+        [
+          "img/63c.jpg"
+        ],
+        [
+          "img/63c.jpg"
+        ]
+      ],
+      "style": "wood",
+      "note": "",
+      "levels": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 4.365,
+      "z": 2.8922302158273383,
+      "w": 0.5983021582733812,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.0,
+      "bounds": {
+        "1": [
+          0.035,
+          0.356
+        ],
+        "2": [
+          0.356,
+          0.677
+        ],
+        "3": [
+          0.677,
+          0.998
+        ],
+        "4": [
+          0.998,
+          1.319
+        ],
+        "5": [
+          1.319,
+          1.64
+        ],
+        "6": [
+          1.64,
+          1.961
+        ]
+      }
+    },
+    {
+      "id": "P3-D5",
+      "p": 3,
+      "s": "D",
+      "e": "5",
+      "title": "Forros y protectores",
+      "refs": [
+        [
+          "img/64b.jpg"
+        ],
+        [
+          "img/64c.jpg"
+        ]
+      ],
+      "style": "long",
+      "note": "",
+      "levels": [
+        2,
+        1
+      ],
+      "x": 4.365,
+      "z": 2.053309352517986,
+      "w": 1.0715395683453235,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          1.5545
+        ],
+        "2": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P3-D6",
+      "p": 3,
+      "s": "D",
+      "e": "6",
+      "title": "Tapasoles",
+      "refs": [
+        [
+          "img/65b.jpg"
+        ],
+        [
+          "img/65c.jpg",
+          "img/66b.jpg"
+        ]
+      ],
+      "style": "long",
+      "note": "",
+      "levels": [
+        2,
+        1
+      ],
+      "x": 4.365,
+      "z": 0.9777697841726626,
+      "w": 1.0715395683453235,
+      "d": 0.366,
+      "angle": -90,
+      "h": 2.1,
+      "bounds": {
+        "1": [
+          0.035,
+          1.5545
+        ],
+        "2": [
+          1.5545,
+          2.061
+        ]
+      }
+    },
+    {
+      "id": "P4-T",
+      "p": 4,
+      "s": "T",
+      "e": "",
+      "title": "Audio y láminas antivibración",
+      "refs": [
+        [
+          "img/66c.jpg",
+          "img/67b.jpg",
+          "img/67c.jpg"
+        ],
+        [
+          "img/68b.jpg",
+          "img/68c.jpg",
+          "img/69b.jpg"
+        ],
+        [
+          "img/69c.jpg",
+          "img/70b.jpg",
+          "img/70c.jpg"
+        ],
+        [
+          "img/71b.jpg",
+          "img/71c.jpg",
+          "img/72b.jpg",
+          "img/72c.jpg"
+        ],
+        [
+          "img/73b.jpg",
+          "img/73c.jpg",
+          "img/74b.jpg",
+          "img/74c.jpg"
+        ]
+      ],
+      "style": "audio",
+      "note": "Frente continuo al fondo. El croquis lo llama «Estante 5» y el PDF lo organiza por cinco niveles.",
+      "levels": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "x": 2.275,
+      "z": 0.21,
+      "w": 4.53,
+      "d": 0.41,
+      "angle": 0,
+      "h": 2.15,
+      "bounds": {
+        "1": [
+          0.035,
+          0.4502
+        ],
+        "2": [
+          0.4502,
+          0.8654
+        ],
+        "3": [
+          0.8654,
+          1.2806
+        ],
+        "4": [
+          1.2806,
+          1.6958
+        ],
+        "5": [
+          1.6958,
+          2.111
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "P1-I1",
+      "ls": [],
+      "photo": "img/1b.jpg",
+      "title": "Tuercas y pernos centinelas",
+      "alias": "perno de seguridad tornillos"
+    },
+    {
+      "id": "P1-I2",
+      "ls": [],
+      "photo": "img/2b.jpg",
+      "title": "Tuercas y fijaciones",
+      "alias": "tornillos pernos wurth"
+    },
+    {
+      "id": "P1-I3",
+      "ls": [],
+      "photo": "img/3b.jpg",
+      "title": "Snakes y bobinas",
+      "alias": "snake rollos"
+    },
+    {
+      "id": "P1-I4",
+      "ls": [
+        4
+      ],
+      "photo": "img/4b.jpg",
+      "title": "Cables y manguera piel de serpiente",
+      "alias": "malla funda espiral bobina"
+    },
+    {
+      "id": "P1-I5",
+      "ls": [
+        3
+      ],
+      "photo": "img/7b.jpg",
+      "title": "Manguera termofundente",
+      "alias": "manguera termocontraible"
+    },
+    {
+      "id": "P1-I6A",
+      "ls": [
+        4
+      ],
+      "photo": "img/8c.jpg",
+      "title": "Multiuso y cajas Jinke",
+      "alias": "jinke"
+    },
+    {
+      "id": "P1-I6A",
+      "ls": [
+        2
+      ],
+      "photo": "img/9c.jpg",
+      "title": "Accesorios Transmeta",
+      "alias": "transmeta"
+    },
+    {
+      "id": "P1-I6B",
+      "ls": [
+        4
+      ],
+      "photo": "img/10c.jpg",
+      "title": "Suples y accesorios DM-10PRO",
+      "alias": "suple revo th"
+    },
+    {
+      "id": "P1-I6B",
+      "ls": [
+        2
+      ],
+      "photo": "img/11c.jpg",
+      "title": "Resortes",
+      "alias": "espirales"
+    },
+    {
+      "id": "P1-I7",
+      "ls": [
+        4
+      ],
+      "photo": "img/12c.jpg",
+      "title": "Gabinete metálico",
+      "alias": "armario salida"
+    },
+    {
+      "id": "P1-I7",
+      "ls": [
+        3,
+        2
+      ],
+      "photo": "img/13b.jpg",
+      "title": "Medios y accesorios de audio",
+      "alias": "abdias dm 8500 pro"
+    },
+    {
+      "id": "P1-D1",
+      "ls": [
+        4
+      ],
+      "photo": "img/14b.jpg",
+      "title": "Focos LED",
+      "alias": "bombillos luces led h4 h7 9005 9006"
+    },
+    {
+      "id": "P1-D1",
+      "ls": [
+        2
+      ],
+      "photo": "img/15b.jpg",
+      "title": "Cables enrollados",
+      "alias": "cable"
+    },
+    {
+      "id": "P1-D1",
+      "ls": [
+        1
+      ],
+      "photo": "img/15c.jpg",
+      "title": "Seguros de computadora Toyota",
+      "alias": "seguro toyota"
+    },
+    {
+      "id": "P1-D2",
+      "ls": [
+        3
+      ],
+      "photo": "img/16c.jpg",
+      "title": "Iluminación VIX y ramales",
+      "alias": "vix s 80w aled luces"
+    },
+    {
+      "id": "P1-D3",
+      "ls": [
+        3
+      ],
+      "photo": "img/18c.jpg",
+      "title": "Iluminación VIX-7-105W",
+      "alias": "vix 7 105w luces"
+    },
+    {
+      "id": "P1-D3",
+      "ls": [
+        1
+      ],
+      "photo": "img/19c.jpg",
+      "title": "Seguro doble",
+      "alias": "seguro"
+    },
+    {
+      "id": "P1-D4",
+      "ls": [
+        4
+      ],
+      "photo": "img/20b.jpg",
+      "title": "Cinturón de seguridad y cajas Force",
+      "alias": "force 903 pro cinturon"
+    },
+    {
+      "id": "P1-D4",
+      "ls": [
+        3
+      ],
+      "photo": "img/20c.jpg",
+      "title": "Iluminación VIX-3-50W y VIX-7-105W",
+      "alias": "luces"
+    },
+    {
+      "id": "P1-D4",
+      "ls": [
+        2
+      ],
+      "photo": "img/21b.jpg",
+      "title": "Barras de iluminación BLS",
+      "alias": "luces slim bls"
+    },
+    {
+      "id": "P1-D4",
+      "ls": [
+        1
+      ],
+      "photo": "img/21c.jpg",
+      "title": "Cajas X-80W",
+      "alias": "iluminación"
+    },
+    {
+      "id": "P1-D5",
+      "ls": [
+        4
+      ],
+      "photo": "img/22b.jpg",
+      "title": "Iluminación Force y F1 Pro",
+      "alias": "luces"
+    },
+    {
+      "id": "P1-D5",
+      "ls": [
+        3
+      ],
+      "photo": "img/22c.jpg",
+      "title": "Iluminación Force-90W-Pro",
+      "alias": "force 90w pro"
+    },
+    {
+      "id": "P1-D5",
+      "ls": [
+        2
+      ],
+      "photo": "img/23b.jpg",
+      "title": "Cajas F18-30 y F13-20",
+      "alias": "lastriv"
+    },
+    {
+      "id": "P2-I1",
+      "ls": [
+        4
+      ],
+      "photo": "img/24b.jpg",
+      "title": "Fusibles y repuestos pequeños",
+      "alias": "fusible 5a 10a 15a"
+    },
+    {
+      "id": "P2-I1",
+      "ls": [
+        3
+      ],
+      "photo": "img/24c.jpg",
+      "title": "Seguros de aros",
+      "alias": "seguro de aro"
+    },
+    {
+      "id": "P2-I2",
+      "ls": [
+        3
+      ],
+      "photo": "img/26b.jpg",
+      "title": "Accesorios en blíster",
+      "alias": "blister"
+    },
+    {
+      "id": "P2-I3",
+      "ls": [
+        3
+      ],
+      "photo": "img/28b.jpg",
+      "title": "Trabatuercas",
+      "alias": "seguro de llantas traba tuercas"
+    },
+    {
+      "id": "P2-I4",
+      "ls": [
+        4
+      ],
+      "photo": "img/29c.jpg",
+      "title": "Portaplacas y flashers",
+      "alias": "porta placa flasher"
+    },
+    {
+      "id": "P2-I4",
+      "ls": [
+        2
+      ],
+      "photo": "img/30c.jpg",
+      "title": "Seguros de batería",
+      "alias": "seguro bateria"
+    },
+    {
+      "id": "P2-I5",
+      "ls": [
+        3
+      ],
+      "photo": "img/32c.jpg",
+      "title": "Fundas para vehículos",
+      "alias": "car cover funda para auto cobertor"
+    },
+    {
+      "id": "P2-I5",
+      "ls": [
+        2
+      ],
+      "photo": "img/33b.jpg",
+      "title": "Fundas para vehículos",
+      "alias": "car cover funda para auto cobertor"
+    },
+    {
+      "id": "P2-I5",
+      "ls": [
+        1
+      ],
+      "photo": "img/34b.jpg",
+      "title": "Fundas para vehículos",
+      "alias": "car cover funda para auto cobertor"
+    },
+    {
+      "id": "P2-D1",
+      "ls": [
+        2
+      ],
+      "photo": "img/36b.jpg",
+      "title": "Accesorios de audio en blíster",
+      "alias": "conectores audio"
+    },
+    {
+      "id": "P2-D1",
+      "ls": [
+        1
+      ],
+      "photo": "img/36c.jpg",
+      "title": "Cable de parlante Ultra Flex Elite",
+      "alias": "speaker wire bobina cable para parlantes sonido"
+    },
+    {
+      "id": "P2-D2",
+      "ls": [
+        2
+      ],
+      "photo": "img/38b.jpg",
+      "title": "Accesorios y organizadores",
+      "alias": "blister cajas organizadoras"
+    },
+    {
+      "id": "P2-D2",
+      "ls": [
+        1
+      ],
+      "photo": "img/38c.jpg",
+      "title": "Conos portátiles",
+      "alias": "cono plegable transito seguridad"
+    },
+    {
+      "id": "P2-D3",
+      "ls": [
+        7,
+        6
+      ],
+      "photo": "img/39b.jpg",
+      "title": "Organizadores y rollos",
+      "alias": "organizador"
+    },
+    {
+      "id": "P2-D3",
+      "ls": [
+        4
+      ],
+      "photo": "img/40b.jpg",
+      "title": "Cintas y accesorios",
+      "alias": "cinta"
+    },
+    {
+      "id": "P2-D3",
+      "ls": [
+        1
+      ],
+      "photo": "img/41c.jpg",
+      "title": "Bobinas de cable",
+      "alias": "rollos de cable"
+    },
+    {
+      "id": "P2-D4",
+      "ls": [
+        6,
+        5
+      ],
+      "photo": "img/42b.jpg",
+      "title": "Rollos de material blanco",
+      "alias": "relleno"
+    },
+    {
+      "id": "P2-D4",
+      "ls": [
+        4,
+        3
+      ],
+      "photo": "img/42c.jpg",
+      "title": "Accesorios en bolsas",
+      "alias": "paquetes"
+    },
+    {
+      "id": "P2-D4",
+      "ls": [
+        2
+      ],
+      "photo": "img/43b.jpg",
+      "title": "Consolas y correas de amarre",
+      "alias": "amarre"
+    },
+    {
+      "id": "P3-I1",
+      "ls": [
+        7,
+        6
+      ],
+      "photo": "img/44c.jpg",
+      "title": "Hilos LED y focos halógenos",
+      "alias": "luces led xenon halogeno h2"
+    },
+    {
+      "id": "P3-I1",
+      "ls": [
+        5,
+        4
+      ],
+      "photo": "img/45b.jpg",
+      "title": "Focos halógenos y xenón",
+      "alias": "h4 h7 9005 focos 12v"
+    },
+    {
+      "id": "P3-I1",
+      "ls": [
+        3
+      ],
+      "photo": "img/45c.jpg",
+      "title": "Focos de 12 V y 24 V",
+      "alias": "focos 12v 24v contacto"
+    },
+    {
+      "id": "P3-I1",
+      "ls": [
+        1
+      ],
+      "photo": "img/46b.jpg",
+      "title": "Cable automotriz",
+      "alias": "cables electricos rollos"
+    },
+    {
+      "id": "P3-I2",
+      "ls": [
+        8,
+        7
+      ],
+      "photo": "img/46c.jpg",
+      "title": "Relés de 5 pines, xenón y pilas",
+      "alias": "relay 12v pilas 9004 relays"
+    },
+    {
+      "id": "P3-I2",
+      "ls": [
+        6,
+        5
+      ],
+      "photo": "img/47b.jpg",
+      "title": "Grapas, brocas y chapitas",
+      "alias": "grapa wurth"
+    },
+    {
+      "id": "P3-I2",
+      "ls": [
+        4,
+        3
+      ],
+      "photo": "img/47c.jpg",
+      "title": "Chapitas y portarrelés",
+      "alias": "elevalunas portarelay"
+    },
+    {
+      "id": "P3-I3",
+      "ls": [
+        4
+      ],
+      "photo": "img/49c.jpg",
+      "title": "Accesorios ARB",
+      "alias": "old man emu tim cb toygrv2"
+    },
+    {
+      "id": "P3-I4",
+      "ls": [
+        5
+      ],
+      "photo": "img/52c.jpg",
+      "title": "Kit 2 en 1 MTX-HLX",
+      "alias": "kit 2en1"
+    },
+    {
+      "id": "P3-D1",
+      "ls": [
+        4
+      ],
+      "photo": "img/54b.jpg",
+      "title": "Alarmas",
+      "alias": "alarma seguridad"
+    },
+    {
+      "id": "P3-D1",
+      "ls": [
+        3
+      ],
+      "photo": "img/54c.jpg",
+      "title": "Alarmas",
+      "alias": "alarma seguridad"
+    },
+    {
+      "id": "P3-D1",
+      "ls": [
+        2,
+        1
+      ],
+      "photo": "img/55b.jpg",
+      "title": "Accesorios y aerosoles",
+      "alias": "spray"
+    },
+    {
+      "id": "P3-D2",
+      "ls": [
+        5
+      ],
+      "photo": "img/55c.jpg",
+      "title": "Cláxones y sirenas",
+      "alias": "claxon klaxon bocina de auto corneta"
+    },
+    {
+      "id": "P3-D2",
+      "ls": [
+        4
+      ],
+      "photo": "img/56b.jpg",
+      "title": "Gancho metálico universal",
+      "alias": "gancho g72001"
+    },
+    {
+      "id": "P3-D2",
+      "ls": [
+        4
+      ],
+      "photo": "img/56c.jpg",
+      "title": "Pegamento Triz",
+      "alias": "triz adhesivo"
+    },
+    {
+      "id": "P3-D2",
+      "ls": [
+        3
+      ],
+      "photo": "img/57b.jpg",
+      "title": "Módulos de alarma",
+      "alias": "alarma modulo"
+    },
+    {
+      "id": "P3-D2",
+      "ls": [
+        2
+      ],
+      "photo": "img/57c.jpg",
+      "title": "Líquido de frenos DOT 4",
+      "alias": "dot4 bosch"
+    },
+    {
+      "id": "P3-D2",
+      "ls": [
+        1
+      ],
+      "photo": "img/58b.jpg",
+      "title": "Aerosoles Würth y sellador Sikaflex",
+      "alias": "sika spray"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        6,
+        5
+      ],
+      "photo": "img/58c.jpg",
+      "title": "Pintura en aerosol y limpiadores",
+      "alias": "spray aerosoles rust oleum"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        4
+      ],
+      "photo": "img/59b.jpg",
+      "title": "Ceras y pulidores Sonax",
+      "alias": "cera polish pulimento"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        4
+      ],
+      "photo": "img/59b.jpg",
+      "title": "Pintura en aerosol",
+      "alias": "spray paint"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        3
+      ],
+      "photo": "img/59c.jpg",
+      "title": "Ambientadores Platinum",
+      "alias": "aromatizante colonia perfume paradise"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        3
+      ],
+      "photo": "img/60b.jpg",
+      "title": "Aerosoles Würth",
+      "alias": "rost off mecanico spray"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        2
+      ],
+      "photo": "img/61b.jpg",
+      "title": "Lubricante WD-40",
+      "alias": "wd40 aceite multiuso"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        2
+      ],
+      "photo": "img/60c.jpg",
+      "title": "Silicona y productos de limpieza",
+      "alias": "sonax ki xtreme silicona"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        2
+      ],
+      "photo": "img/61b.jpg",
+      "title": "Champú para autos y limpiadores Sonax",
+      "alias": "shampoo champu lavado crema para cueros"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        1
+      ],
+      "photo": "img/61c.jpg",
+      "title": "Sellante antipinchazos",
+      "alias": "xtire neumaticos llantas"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        1
+      ],
+      "photo": "img/62b.jpg",
+      "title": "Limpiador de acero 3M y líquidos",
+      "alias": "limpieza"
+    },
+    {
+      "id": "P3-D3",
+      "ls": [
+        1
+      ],
+      "photo": "img/62b.jpg",
+      "title": "Lámpara de emergencia Dixon",
+      "alias": "led lampara"
+    },
+    {
+      "id": "P3-D4",
+      "ls": [
+        5
+      ],
+      "photo": "img/62c.jpg",
+      "title": "Cinta de espuma",
+      "alias": "foam tape cinta adhesiva"
+    },
+    {
+      "id": "P3-D4",
+      "ls": [
+        4
+      ],
+      "photo": "img/63b.jpg",
+      "title": "Emblemas y protectores de puertas",
+      "alias": "protector puerta"
+    },
+    {
+      "id": "P3-D5",
+      "ls": [
+        2
+      ],
+      "photo": "img/64b.jpg",
+      "title": "Forros de timón",
+      "alias": "funda de volante cubrevolante"
+    },
+    {
+      "id": "P3-D5",
+      "ls": [
+        1
+      ],
+      "photo": "img/64c.jpg",
+      "title": "Protectores y forros",
+      "alias": "forro"
+    },
+    {
+      "id": "P3-D6",
+      "ls": [
+        2
+      ],
+      "photo": "img/65b.jpg",
+      "title": "Tapasoles",
+      "alias": "parasol tapasol parasoles"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        5
+      ],
+      "photo": "img/67c.jpg",
+      "title": "Subwoofers Rockford Fosgate",
+      "alias": "punch p3sd4 12 subwoofer"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        4
+      ],
+      "photo": "img/68b.jpg",
+      "title": "Radios",
+      "alias": "autorradio radio pantalla pioneer alpine"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        4
+      ],
+      "photo": "img/68c.jpg",
+      "title": "Amplificadores",
+      "alias": "amplificador monoblock musway epic vx400"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        4
+      ],
+      "photo": "img/69b.jpg",
+      "title": "Bocinas",
+      "alias": "parlante altavoz hertz helix jl audio"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        3
+      ],
+      "photo": "img/70b.jpg",
+      "title": "Parlantes y accesorios de audio",
+      "alias": "bocinas parlante"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        2
+      ],
+      "photo": "img/71b.jpg",
+      "title": "Parlantes BlackAir",
+      "alias": "bocinas blackair 6c"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        2
+      ],
+      "photo": "img/72b.jpg",
+      "title": "Tweeters",
+      "alias": "tweeter"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        2
+      ],
+      "photo": "img/72c.jpg",
+      "title": "Subwoofers Kicker",
+      "alias": "subwoofer 12"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        1
+      ],
+      "photo": "img/73c.jpg",
+      "title": "Láminas antivibración",
+      "alias": "aislante acustico insonorizante"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        1
+      ],
+      "photo": "img/74b.jpg",
+      "title": "Láminas CTK",
+      "alias": "antivibracion insonorizante"
+    },
+    {
+      "id": "P4-T",
+      "ls": [
+        1
+      ],
+      "photo": "img/74c.jpg",
+      "title": "Subwoofers Hertz",
+      "alias": "subwoofer 12 ss12 d2"
+    },
+    {
+      "id": "P3-I1",
+      "ls": [
+        2
+      ],
+      "photo": "img/45c.jpg",
+      "title": "Cable automotriz",
+      "alias": "cables electricos rollos"
+    }
+  ],
+  "photos": {
+    "75b": "img/75b.jpg",
+    "76b": "img/76b.jpg",
+    "76c": "img/76c.jpg",
+    "77b": "img/77b.jpg",
+    "78b": "img/78b.jpg",
+    "78c": "img/78c.jpg",
+    "79b": "img/79b.jpg",
+    "79c": "img/79c.jpg",
+    "entry": "img/entry.jpg",
+    "office0": "img/office0.jpg",
+    "office1": "img/office1.jpg",
+    "office2": "img/office2.jpg",
+    "office3": "img/office3.jpg",
+    "office4": "img/office4.jpg",
+    "office5": "img/office5.jpg",
+    "sketch": "img/sketch.jpg",
+    "still": "img/still.jpg"
+  }
+}
